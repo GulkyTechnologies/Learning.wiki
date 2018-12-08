@@ -1,2 +1,2 @@
 - [Create serverless applications](https://docs.microsoft.com/en-us/learn/paths/create-serverless-applications/)
-- * [Azure Functions triggers and bindings concepts](https://docs.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings)
+- *[Azure Functions triggers and bindings concepts](https://docs.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings)
