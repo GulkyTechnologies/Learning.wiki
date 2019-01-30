@@ -1,1 +1,1 @@
-Microsoft Azure Fundamentals: https://www.microsoft.com/en-us/learning/exam-az-900.aspx
+Microsoft Azure Fundamentals: [Exam AZ-900](https://www.microsoft.com/en-us/learning/exam-az-900.aspx)
