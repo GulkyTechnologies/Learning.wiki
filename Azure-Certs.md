@@ -1,5 +1,7 @@
 My Path to Azure:
-1. [Microsoft Azure Fundamentals](https://www.microsoft.com/en-us/learning/azure-fundamentals.aspx) : [Exam AZ-900](https://www.microsoft.com/en-us/learning/exam-az-900.aspx)
+1. [Microsoft Azure Fundamentals](https://www.microsoft.com/en-us/learning/azure-fundamentals.aspx) : 
+   * Microsoft Lear: https://docs.microsoft.com/en-us/learn/paths/azure-fundamentals/
+   * Exams: [AZ-900](https://www.microsoft.com/en-us/learning/exam-az-900.aspx)
 2. [Azure Developer Associate](https://www.microsoft.com/en-us/learning/azure-developer.aspx)
    * [Exam AZ-203](https://www.microsoft.com/en-us/learning/exam-AZ-203.aspx)
    * Pluralsight: [Developing Solutions for Microsoft Azure (AZ-203)](https://app.pluralsight.com/paths/certificate/developing-solutions-for-microsoft-azure-az-203)
