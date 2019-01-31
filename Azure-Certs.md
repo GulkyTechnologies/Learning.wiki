@@ -4,4 +4,6 @@ My Path to Azure:
    * [Exam AZ-203](https://www.microsoft.com/en-us/learning/exam-AZ-203.aspx)
    * Pluralsight: [Developing Solutions for Microsoft Azure (AZ-203)](https://app.pluralsight.com/paths/certificate/developing-solutions-for-microsoft-azure-az-203)
 3. [Azure DevOps Engineer Expert](https://www.microsoft.com/en-us/learning/azure-devops.aspx) : [Exam AZ-400](https://www.microsoft.com/en-us/learning/exam-AZ-400.aspx)
-4. [Azure Solutions Architect Expert](https://www.microsoft.com/en-us/learning/azure-solutions-architect.aspx) : [Exam AZ-300](https://www.microsoft.com/en-us/learning/exam-AZ-300.aspx), [Exam AZ-301](https://www.microsoft.com/en-us/learning/exam-AZ-301.aspx)
+4. [Azure Solutions Architect Expert](https://www.microsoft.com/en-us/learning/azure-solutions-architect.aspx)
+   * Exams: [AZ-300](https://www.microsoft.com/en-us/learning/exam-AZ-300.aspx), [AZ-301](https://www.microsoft.com/en-us/learning/exam-AZ-301.aspx)
+   * Pluralsight: [Microsoft Azure Architect Technologies (AZ-300)](https://app.pluralsight.com/paths/certificate/microsoft-azure-architect-technologies-az-300), [Microsoft Azure Architect Design (AZ-301)](https://app.pluralsight.com/paths/certificate/microsoft-azure-architect-design-az-301)
