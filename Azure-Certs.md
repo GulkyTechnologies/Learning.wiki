@@ -1,3 +1,5 @@
+Microsoft Cloud Copetency: https://partner.microsoft.com/en-ca/membership/cloud-platform-competency
+
 My Path to Azure:
 1. [Microsoft Azure Fundamentals](https://www.microsoft.com/en-us/learning/azure-fundamentals.aspx) : 
    * Microsoft Learn: https://docs.microsoft.com/en-us/learn/paths/azure-fundamentals/
