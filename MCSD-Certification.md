@@ -1,3 +1,4 @@
+Retired Exams: https://www.microsoft.com/en-ca/learning/retired-certification-exams.aspx
 Main URL: https://www.microsoft.com/en-ca/learning/mcsd-app-builder-certification.aspx
 
 Step1: MCSA: https://www.microsoft.com/en-ca/learning/mcsa-web-applications-certification.aspx
