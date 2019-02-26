@@ -5,3 +5,4 @@
 - [Azure Strategy and Implementation Guide](https://azure.microsoft.com/mediahandler/files/resourcefiles/efc32c2a-5c32-407c-a67d-6116cb810546/Azure_Strategic_Implementation_Guide_for_IT_Organizations_New_to_Azure.pdf?wt.mc_id=mkto_em385099A1LA1&ls=email&mkt_tok=eyJpIjoiWlRnMFlXVmxPVEUzWldNeiIsInQiOiJ3UzVcL0R2b0ZQK2ZNREFjSGlLeGxIMEc3cFwvTUJXODFzZ1BMZUJ5eEo2Z3poSlwvUTZJRmhvdXZsWmVoUVlXSVJtM3VIeFk4UmhldEhhYmk1dFZrVTltWFJjNjJwV1ZLUHZuQjNiazNjbm9vQ005R2YzVHEweW52NDY5bjBoXC9Tb0JnM3lcL2pENzF2cWwzallcL3pvaTNzcWc9PSJ9) **Microsoft Book**
 - [9 myths about moving to the cloud](https://clouddamcdnprodep.azureedge.net/asm/1599711/Original) **Book** 
 - [Topologies for Azure AD Connect](https://docs.microsoft.com/en-us/azure/active-directory/hybrid/plan-connect-topologies)
+- [How to decide if Azure AD Domain Services is right for your use-case](https://docs.microsoft.com/en-us/azure/active-directory-domain-services/active-directory-ds-comparison)
