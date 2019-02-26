@@ -1,1 +1,2 @@
 - [Azure Storage Explorer](https://azure.microsoft.com/en-ca/features/storage-explorer/)
+- [Graph Explorer](https://graphexplorer.azurewebsites.net)
