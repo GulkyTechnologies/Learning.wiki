@@ -7,3 +7,5 @@
 - [Topologies for Azure AD Connect](https://docs.microsoft.com/en-us/azure/active-directory/hybrid/plan-connect-topologies)
 - [How to decide if Azure AD Domain Services is right for your use-case](https://docs.microsoft.com/en-us/azure/active-directory-domain-services/active-directory-ds-comparison)
 - [Dynamic membership rules for groups in Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/users-groups-roles/groups-dynamic-membership)
+- [What is Authentication](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-scenarios)
+- [Claims in Azure AD security tokens](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-scenarios#claims-in-azure-ad-security-tokens)
