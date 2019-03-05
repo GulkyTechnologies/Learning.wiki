@@ -12,3 +12,4 @@
 - [What is Authentication](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-scenarios)
 - [Claims in Azure AD security tokens](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-scenarios#claims-in-azure-ad-security-tokens)
 - [Choose the right authentication method for your Azure Active Directory hybrid identity solution](https://docs.microsoft.com/en-us/azure/security/azure-ad-choose-authn)
+- [Azure Active Directory risk events](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/concept-risk-events)
