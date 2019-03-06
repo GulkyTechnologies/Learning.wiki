@@ -9,7 +9,7 @@
 - [How to decide if Azure AD Domain Services is right for your use-case](https://docs.microsoft.com/en-us/azure/active-directory-domain-services/active-directory-ds-comparison)
 - [Dynamic membership rules for groups in Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/users-groups-roles/groups-dynamic-membership)
   ### Designing Azure AD Authentication 
-- [What is Authentication](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-scenarios)
+- [What is Authentication **aka** Authentication Scenarios for Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-scenarios)
 - [Claims in Azure AD security tokens](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-scenarios#claims-in-azure-ad-security-tokens)
 - [Choose the right authentication method for your Azure Active Directory hybrid identity solution](https://docs.microsoft.com/en-us/azure/security/azure-ad-choose-authn)
 - [**Identity Proctection**: Azure Active Directory risk events](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/concept-risk-events)
