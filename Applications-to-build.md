@@ -1,0 +1,1 @@
+- [Employee Information Chat bot](https://azure.microsoft.com/en-ca/solutions/architecture/information-chatbot/)
