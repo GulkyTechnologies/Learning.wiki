@@ -15,3 +15,5 @@
 - [**Identity Proctection**: Azure Active Directory risk events](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/concept-risk-events)
 - [**Authentication Scenarios for Azure AD**](https://docs.microsoft.com/en-us/azure/active-directory/develop/app-types)
 - [What is managed identities for Azure resources?](https://docs.microsoft.com/en-us/azure/active-directory/managed-identities-azure-resources/overview)
+  ### Designing Azure AD Authorization
+- [Set up Azure Key Vault with key rotation and auditing](https://docs.microsoft.com/en-us/azure/key-vault/key-vault-key-rotation-log-monitoring)
