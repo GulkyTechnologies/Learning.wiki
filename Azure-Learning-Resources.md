@@ -17,3 +17,5 @@
 - [What is managed identities for Azure resources?](https://docs.microsoft.com/en-us/azure/active-directory/managed-identities-azure-resources/overview)
   ### Designing Azure AD Authorization
 - [Set up Azure Key Vault with key rotation and auditing](https://docs.microsoft.com/en-us/azure/key-vault/key-vault-key-rotation-log-monitoring)
+  ### Designing Azure Auditing
+- [Azure logging and auditing](https://docs.microsoft.com/en-us/azure/security/azure-log-audit)
