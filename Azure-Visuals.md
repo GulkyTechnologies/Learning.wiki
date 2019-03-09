@@ -1,0 +1,1 @@
+![Types Of Cloud Service](https://user-images.githubusercontent.com/6054799/54066047-5d53a080-41f7-11e9-8890-f56b186cb9e3.png)
